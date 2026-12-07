@@ -31,10 +31,11 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
  Identifying the given model.
 
 ### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+First, open the assembly project in Autodesk Fusion. Navigate to the Insert menu and select the Insert Derive option. Browse and select the required component files to import them into the assembly workspace. In this project, we import four components: Finger, Gear Linkage, Secondary Linkage, and Base. After selecting each component, confirm the insertion and ensure that all the required parts are available in the assembly workspace. These components will be used for creating the final assembly model.
 
 ### STEP 3: 
-We place the base model onto the X-Y plane.
+First, select the base model from the design workspace. Use the Move/Copy tool to position the base model on the X-Y plane. Adjust its position and orientation so that the bottom surface of the model rests properly on the X-Y plane. Ensure that the model is correctly placed and aligned with the origin before proceeding to the next step.
+
 <img width="574" height="658" alt="image" src="https://github.com/user-attachments/assets/d71371d9-1474-4a41-9680-157eb358e8ab" />
 
 
@@ -44,7 +45,7 @@ For aligning the component onto the base, we use the align option, available in 
 For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
 
 ### STEP 5: 
-We follow the same steps for aligning the components onto their respective slots on the base component.
+The Align tool is used to position the individual components accurately onto their respective slots on the base component. First, select the component that needs to be aligned and then select the corresponding slot on the base component. Use the alignment options to match the position and orientation of both components. Repeat the same procedure for all the remaining components until each component is correctly positioned in its respective slot. Finally, check the alignment to ensure that all components are placed properly without overlapping or misalignment.
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
