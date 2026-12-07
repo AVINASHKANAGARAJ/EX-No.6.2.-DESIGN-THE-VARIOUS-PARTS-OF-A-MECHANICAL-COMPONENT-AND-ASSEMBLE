@@ -1,5 +1,5 @@
 # EX No.6.2.DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
-## DATE:07-12-2026<img width="866" height="621" alt="WhatsApp Image 2026-12-07 at 8 23 35 PM (1)" src="https://github.com/user-attachments/assets/66b3344e-2fed-49ef-94e8-2efdbb73f6bc" />
+## DATE:07-12-2026
 
 
 ## AIM: 
